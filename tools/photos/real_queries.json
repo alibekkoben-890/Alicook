@@ -1,1 +1,387 @@
-{"1652":["gołąbki tomato sauce","polish stuffed cabbage rolls","cabbage rolls tomato sauce","golabki"],"1637":["chicken stroganoff","estrogonofe de frango","chicken stroganoff rice","creamy chicken mushrooms rice"],"1595":["chicken satay peanut sauce","satay ayam","chicken skewers peanut sauce","sate ayam"]}
+{
+"1662": [
+"Butter chicken",
+"Butter chicken dish",
+"Butter chicken food"
+],
+"1663": [
+"Lamb rogan josh",
+"Lamb rogan josh dish",
+"Lamb rogan josh food"
+],
+"1664": [
+"Dal makhani",
+"Dal makhani dish",
+"Dal makhani food"
+],
+"1665": [
+"Vegetable pulao",
+"Vegetable pulao dish",
+"Vegetable pulao food"
+],
+"1666": [
+"Aloo paratha",
+"Aloo paratha dish",
+"Aloo paratha food"
+],
+"1667": [
+"Lemon rice",
+"Lemon rice dish",
+"Lemon rice food"
+],
+"1668": [
+"Shrimp masala",
+"Shrimp masala dish",
+"Shrimp masala food"
+],
+"1669": [
+"Oven tandoori chicken",
+"Oven tandoori chicken dish",
+"Oven tandoori chicken food"
+],
+"1670": [
+"Gajar ka halwa",
+"Gajar ka halwa dish",
+"Gajar ka halwa food"
+],
+"1671": [
+"Beef massaman curry",
+"Beef massaman curry dish",
+"Beef massaman curry food"
+],
+"1672": [
+"Thai red curry with chicken",
+"Thai red curry with chicken dish",
+"Thai red curry with chicken food"
+],
+"1673": [
+"Larb gai",
+"Larb gai dish",
+"Larb gai food"
+],
+"1674": [
+"Thai beef salad",
+"Thai beef salad dish",
+"Thai beef salad food"
+],
+"1675": [
+"Thai steamed fish with lime and garlic",
+"Thai steamed fish with lime and garlic dish",
+"Thai steamed fish with lime and garlic food"
+],
+"1676": [
+"Beef pad see ew",
+"Beef pad see ew dish",
+"Beef pad see ew food"
+],
+"1677": [
+"Thai cashew chicken",
+"Thai cashew chicken dish",
+"Thai cashew chicken food"
+],
+"1678": [
+"Thai iced tea",
+"Thai iced tea dish",
+"Thai iced tea food"
+],
+"1679": [
+"Thai omelette with vegetables",
+"Thai omelette with vegetables dish",
+"Thai omelette with vegetables food"
+],
+"1680": [
+"Bun thit nuong",
+"Bun thit nuong dish",
+"Bun thit nuong food"
+],
+"1681": [
+"Pho ga",
+"Pho ga dish",
+"Pho ga food"
+],
+"1682": [
+"Banh xeo",
+"Banh xeo dish",
+"Banh xeo food"
+],
+"1683": [
+"Vietnamese chicken cabbage salad",
+"Vietnamese chicken cabbage salad dish",
+"Vietnamese chicken cabbage salad food"
+],
+"1684": [
+"Vietnamese caramel pork",
+"Vietnamese caramel pork dish",
+"Vietnamese caramel pork food"
+],
+"1685": [
+"Banh mi with chicken",
+"Banh mi with chicken dish",
+"Banh mi with chicken food"
+],
+"1686": [
+"Vietnamese condensed milk coffee",
+"Vietnamese condensed milk coffee dish",
+"Vietnamese condensed milk coffee food"
+],
+"1687": [
+"Vietnamese tofu and vegetable stir-fry",
+"Vietnamese tofu and vegetable stir-fry dish",
+"Vietnamese tofu and vegetable stir-fry food"
+],
+"1688": [
+"Seafood paella",
+"Seafood paella dish",
+"Seafood paella food"
+],
+"1689": [
+"Gambas al ajillo",
+"Gambas al ajillo dish",
+"Gambas al ajillo food"
+],
+"1690": [
+"Salmorejo",
+"Salmorejo dish",
+"Salmorejo food"
+],
+"1691": [
+"Patatas bravas",
+"Patatas bravas dish",
+"Patatas bravas food"
+],
+"1692": [
+"Spanish garlic chicken",
+"Spanish garlic chicken dish",
+"Spanish garlic chicken food"
+],
+"1693": [
+"Spanish flan",
+"Spanish flan dish",
+"Spanish flan food"
+],
+"1694": [
+"Eisbein",
+"Eisbein dish",
+"Eisbein food"
+],
+"1695": [
+"Wiener schnitzel",
+"Wiener schnitzel dish",
+"Wiener schnitzel food"
+],
+"1696": [
+"German braised red cabbage",
+"German braised red cabbage dish",
+"German braised red cabbage food"
+],
+"1697": [
+"Kartoffelpuffer",
+"Kartoffelpuffer dish",
+"Kartoffelpuffer food"
+],
+"1698": [
+"German pork roulade",
+"German pork roulade dish",
+"German pork roulade food"
+],
+"1699": [
+"Baked sausages with potatoes",
+"Baked sausages with potatoes dish",
+"Baked sausages with potatoes food"
+],
+"1700": [
+"Creamy mushroom sauce with potatoes",
+"Creamy mushroom sauce with potatoes dish",
+"Creamy mushroom sauce with potatoes food"
+],
+"1701": [
+"Beef kibbeh",
+"Beef kibbeh dish",
+"Beef kibbeh food"
+],
+"1702": [
+"Shish tawook",
+"Shish tawook dish",
+"Shish tawook food"
+],
+"1703": [
+"Lebanese lentil soup",
+"Lebanese lentil soup dish",
+"Lebanese lentil soup food"
+],
+"1704": [
+"Labneh with olive oil",
+"Labneh with olive oil dish",
+"Labneh with olive oil food"
+],
+"1705": [
+"Lebanese rice with vermicelli and chicken",
+"Lebanese rice with vermicelli and chicken dish",
+"Lebanese rice with vermicelli and chicken food"
+],
+"1706": [
+"Cheese manakish",
+"Cheese manakish dish",
+"Cheese manakish food"
+],
+"1707": [
+"Chicken tagine with olives and lemon",
+"Chicken tagine with olives and lemon dish",
+"Chicken tagine with olives and lemon food"
+],
+"1708": [
+"Kefta tagine",
+"Kefta tagine dish",
+"Kefta tagine food"
+],
+"1709": [
+"Lamb with prunes",
+"Lamb with prunes dish",
+"Lamb with prunes food"
+],
+"1710": [
+"Couscous with vegetables and chickpeas",
+"Couscous with vegetables and chickpeas dish",
+"Couscous with vegetables and chickpeas food"
+],
+"1711": [
+"Moroccan khobz bread",
+"Moroccan khobz bread dish",
+"Moroccan khobz bread food"
+],
+"1712": [
+"Pao de queijo",
+"Pao de queijo dish",
+"Pao de queijo food"
+],
+"1713": [
+"Moqueca fish stew",
+"Moqueca fish stew dish",
+"Moqueca fish stew food"
+],
+"1714": [
+"Chicken empada",
+"Chicken empada dish",
+"Chicken empada food"
+],
+"1715": [
+"Coxinha",
+"Coxinha dish",
+"Coxinha food"
+],
+"1716": [
+"Brazilian limeade",
+"Brazilian limeade dish",
+"Brazilian limeade food"
+],
+"1717": [
+"Brazilian beef and bean stew",
+"Brazilian beef and bean stew dish",
+"Brazilian beef and bean stew food"
+],
+"1718": [
+"Cornbread",
+"Cornbread dish",
+"Cornbread food"
+],
+"1719": [
+"BBQ ribs",
+"BBQ ribs dish",
+"BBQ ribs food"
+],
+"1720": [
+"Chicken corn chowder",
+"Chicken corn chowder dish",
+"Chicken corn chowder food"
+],
+"1721": [
+"American apple pie",
+"American apple pie dish",
+"American apple pie food"
+],
+"1722": [
+"Southern fried chicken",
+"Southern fried chicken dish",
+"Southern fried chicken food"
+],
+"1723": [
+"Aji de gallina",
+"Aji de gallina dish",
+"Aji de gallina food"
+],
+"1724": [
+"Peruvian roast chicken",
+"Peruvian roast chicken dish",
+"Peruvian roast chicken food"
+],
+"1725": [
+"Peruvian corn and avocado salad",
+"Peruvian corn and avocado salad dish",
+"Peruvian corn and avocado salad food"
+],
+"1726": [
+"Arroz con pollo",
+"Arroz con pollo dish",
+"Arroz con pollo food"
+],
+"1727": [
+"Picarones",
+"Picarones dish",
+"Picarones food"
+],
+"1728": [
+"Pierogi ruskie",
+"Pierogi ruskie dish",
+"Pierogi ruskie food"
+],
+"1729": [
+"Kotlet schabowy",
+"Kotlet schabowy dish",
+"Kotlet schabowy food"
+],
+"1730": [
+"Polish white borscht",
+"Polish white borscht dish",
+"Polish white borscht food"
+],
+"1731": [
+"Golabki",
+"Golabki dish",
+"Golabki food"
+],
+"1732": [
+"Polish cranberry kisiel",
+"Polish cranberry kisiel dish",
+"Polish cranberry kisiel food"
+],
+"1733": [
+"Nasi goreng",
+"Nasi goreng dish",
+"Nasi goreng food"
+],
+"1734": [
+"Chicken satay",
+"Chicken satay dish",
+"Chicken satay food"
+],
+"1735": [
+"Gado-gado",
+"Gado-gado dish",
+"Gado-gado food"
+],
+"1736": [
+"Beef rendang",
+"Beef rendang dish",
+"Beef rendang food"
+],
+"1737": [
+"Mie goreng",
+"Mie goreng dish",
+"Mie goreng food"
+],
+"1738": [
+"Soto ayam",
+"Soto ayam dish",
+"Soto ayam food"
+]
+}
