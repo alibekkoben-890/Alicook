@@ -1,0 +1,27 @@
+{
+ "1717": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of beef and red bean stew in a bowl with rice, Brazilian home cooking, on a wooden table, natural light, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.241,
+   0.2622,
+   0.2487,
+   0.2532
+  ],
+  "match": [
+   0.241,
+   0.2622,
+   0.2487,
+   0.2532
+  ],
+  "bad": [
+   0.1527,
+   0.1612,
+   0.1557,
+   0.1578
+  ]
+ }
+}

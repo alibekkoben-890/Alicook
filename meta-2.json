@@ -1,0 +1,27 @@
+{
+ "1698": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of sliced pork roulade rolls with bacon and pickle filling, braised in brown gravy, on a plate with potatoes, on a wooden table, natural light, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.261,
+   0.2589,
+   0.2681,
+   0.2758
+  ],
+  "match": [
+   0.261,
+   0.2589,
+   0.2681,
+   0.2758
+  ],
+  "bad": [
+   0.1743,
+   0.1743,
+   0.1695,
+   0.1728
+  ]
+ }
+}

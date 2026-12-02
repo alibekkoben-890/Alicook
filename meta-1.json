@@ -1,0 +1,27 @@
+{
+ "1696": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of braised red cabbage with apple in a white bowl, glossy purple cabbage, side dish, on a wooden table, natural light, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.3066,
+   0.2808,
+   0.2782,
+   0.2553
+  ],
+  "match": [
+   0.3066,
+   0.2808,
+   0.2782,
+   0.2553
+  ],
+  "bad": [
+   0.1629,
+   0.1719,
+   0.17,
+   0.1722
+  ]
+ }
+}

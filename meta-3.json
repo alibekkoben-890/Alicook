@@ -1,0 +1,27 @@
+{
+ "1705": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Lebanese rice with golden vermicelli noodles topped with pulled chicken and toasted almonds on a plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2818,
+   0.3139,
+   0.2833,
+   0.2465
+  ],
+  "match": [
+   0.2818,
+   0.3139,
+   0.2833,
+   0.2465
+  ],
+  "bad": [
+   0.1693,
+   0.1666,
+   0.1734,
+   0.1913
+  ]
+ }
+}

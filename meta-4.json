@@ -1,0 +1,27 @@
+{
+ "1708": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of meatballs baked in a tomato sauce with eggs cracked on top in a clay tagine dish, Moroccan kefta tagine, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.2532,
+   0.2334,
+   0.3022,
+   0.2881
+  ],
+  "match": [
+   0.2532,
+   0.2334,
+   0.3022,
+   0.2881
+  ],
+  "bad": [
+   0.1647,
+   0.1807,
+   0.1614,
+   0.1834
+  ]
+ }
+}
