@@ -1,0 +1,27 @@
+{
+ "1248": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Hong shao rou, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.298,
+   0.2461,
+   0.2083,
+   0.2639
+  ],
+  "match": [
+   0.298,
+   0.247,
+   0.2152,
+   0.2639
+  ],
+  "bad": [
+   0.1922,
+   0.1989,
+   0.1792,
+   0.193
+  ]
+ }
+}

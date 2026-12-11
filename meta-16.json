@@ -1,0 +1,27 @@
+{
+ "850": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Kiymali pide, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2243,
+   0.2567,
+   0.2108,
+   0.2553
+  ],
+  "match": [
+   0.2249,
+   0.2567,
+   0.2209,
+   0.2553
+  ],
+  "bad": [
+   0.1759,
+   0.1745,
+   0.1913,
+   0.1805
+  ]
+ }
+}

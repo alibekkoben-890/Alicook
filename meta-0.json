@@ -1,0 +1,27 @@
+{
+ "1103": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Agedashi tofu, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.2979,
+   0.3201,
+   0.297,
+   0.3234
+  ],
+  "match": [
+   0.2979,
+   0.3201,
+   0.297,
+   0.3234
+  ],
+  "bad": [
+   0.1814,
+   0.1761,
+   0.1843,
+   0.1847
+  ]
+ }
+}

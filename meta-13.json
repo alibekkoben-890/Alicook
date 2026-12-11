@@ -1,0 +1,27 @@
+{
+ "1655": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Nasi goreng, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2228,
+   0.3023,
+   0.289,
+   0.2816
+  ],
+  "match": [
+   0.2293,
+   0.3023,
+   0.289,
+   0.2816
+  ],
+  "bad": [
+   0.1922,
+   0.1845,
+   0.165,
+   0.1918
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "1360": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Huli huli chicken, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.2757,
+   0.2565,
+   0.2338,
+   0.2806
+  ],
+  "match": [
+   0.2757,
+   0.2565,
+   0.2358,
+   0.2806
+  ],
+  "bad": [
+   0.1851,
+   0.1729,
+   0.1898,
+   0.1815
+  ]
+ }
+}

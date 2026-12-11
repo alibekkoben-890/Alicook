@@ -1,0 +1,27 @@
+{
+ "634": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Badrijani, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.1057,
+   0.139,
+   0.1317,
+   0.1388
+  ],
+  "match": [
+   0.1514,
+   0.1695,
+   0.1731,
+   0.1764
+  ],
+  "bad": [
+   0.1929,
+   0.1807,
+   0.206,
+   0.2016
+  ]
+ }
+}

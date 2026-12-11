@@ -1,0 +1,27 @@
+{
+ "1319": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Mushroom and cheese quesadilla, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.2828,
+   0.2809,
+   0.2723,
+   0.2853
+  ],
+  "match": [
+   0.2828,
+   0.2809,
+   0.2723,
+   0.2853
+  ],
+  "bad": [
+   0.1565,
+   0.1758,
+   0.1708,
+   0.1721
+  ]
+ }
+}

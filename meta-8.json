@@ -1,0 +1,27 @@
+{
+ "1663": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Lamb rogan josh, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2579,
+   0.2724,
+   0.2198,
+   0.2361
+  ],
+  "match": [
+   0.2579,
+   0.2724,
+   0.2258,
+   0.2361
+  ],
+  "bad": [
+   0.2009,
+   0.1747,
+   0.188,
+   0.1712
+  ]
+ }
+}

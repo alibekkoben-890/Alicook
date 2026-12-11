@@ -1,0 +1,27 @@
+{
+ "1640": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of American apple pie, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.2786,
+   0.2561,
+   0.277,
+   0.268
+  ],
+  "match": [
+   0.2786,
+   0.2561,
+   0.277,
+   0.268
+  ],
+  "bad": [
+   0.1635,
+   0.1639,
+   0.1643,
+   0.1708
+  ]
+ }
+}

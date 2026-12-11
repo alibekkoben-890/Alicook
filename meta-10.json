@@ -1,0 +1,27 @@
+{
+ "1125": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Urfa kebab, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.2541,
+   0.2328,
+   0.2447,
+   0.1624
+  ],
+  "match": [
+   0.2541,
+   0.2328,
+   0.2447,
+   0.1838
+  ],
+  "bad": [
+   0.1813,
+   0.1783,
+   0.1851,
+   0.1766
+  ]
+ }
+}

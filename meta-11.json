@@ -1,0 +1,27 @@
+{
+ "1377": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Hawaiian chicken katsu, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.2578,
+   0.22,
+   0.1925,
+   0.273
+  ],
+  "match": [
+   0.2578,
+   0.2271,
+   0.2041,
+   0.273
+  ],
+  "bad": [
+   0.1769,
+   0.1913,
+   0.1774,
+   0.1813
+  ]
+ }
+}

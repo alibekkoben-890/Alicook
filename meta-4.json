@@ -1,0 +1,27 @@
+{
+ "1193": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Cheese soufflé, served on a plain white round ceramic plate, wooden table, soft natural window light, slightly angled top view, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2952,
+   0.296,
+   0.2877,
+   0.2681
+  ],
+  "match": [
+   0.2952,
+   0.296,
+   0.2877,
+   0.2681
+  ],
+  "bad": [
+   0.1715,
+   0.2006,
+   0.1643,
+   0.1611
+  ]
+ }
+}
