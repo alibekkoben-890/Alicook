@@ -1,0 +1,227 @@
+{
+ "902": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Steamed pollock with carrot and onion, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2718,
+   0.2846,
+   0.2811,
+   0.2816
+  ],
+  "match": [
+   0.2718,
+   0.2846,
+   0.2811,
+   0.2816
+  ],
+  "bad": [
+   0.1775,
+   0.1839,
+   0.1824,
+   0.1854
+  ]
+ },
+ "983": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Tary kozhe (millet and ayran drink), served in a deep bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white ceramic bowl",
+  "best": 3,
+  "score": [
+   0.2429,
+   0.2213,
+   0.2515,
+   0.2665
+  ],
+  "match": [
+   0.2429,
+   0.2275,
+   0.2515,
+   0.2665
+  ],
+  "bad": [
+   0.1451,
+   0.1897,
+   0.1797,
+   0.1752
+  ]
+ },
+ "1022": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of rice with beef pieces in a bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.2459,
+   0.253,
+   0.2425,
+   0.2546
+  ],
+  "match": [
+   0.2459,
+   0.253,
+   0.2425,
+   0.2546
+  ],
+  "bad": [
+   0.179,
+   0.1828,
+   0.1685,
+   0.1788
+  ]
+ },
+ "1160": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of ishli kufta: oval football-shaped bulgur shells stuffed with minced meat, deep-fried golden brown, several on a plate with lemon, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2998,
+   0.289,
+   0.2524,
+   0.2514
+  ],
+  "match": [
+   0.2998,
+   0.289,
+   0.2524,
+   0.2514
+  ],
+  "bad": [
+   0.1829,
+   0.2082,
+   0.1854,
+   0.1696
+  ]
+ },
+ "1292": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Light pink salmon soup, served in a deep bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white ceramic bowl",
+  "best": 1,
+  "score": [
+   0.316,
+   0.3553,
+   0.3196,
+   0.2952
+  ],
+  "match": [
+   0.316,
+   0.3553,
+   0.3196,
+   0.2952
+  ],
+  "bad": [
+   0.1917,
+   0.1947,
+   0.18,
+   0.2012
+  ]
+ },
+ "1420": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of vermicelli soup with meat in a bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white ceramic bowl",
+  "best": 3,
+  "score": [
+   0.2331,
+   0.2486,
+   0.2499,
+   0.2593
+  ],
+  "match": [
+   0.2331,
+   0.2486,
+   0.2499,
+   0.2593
+  ],
+  "bad": [
+   0.179,
+   0.181,
+   0.1949,
+   0.171
+  ]
+ },
+ "1472": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of lamb steamed with tomatoes and vegetables in a pot, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 1,
+  "score": [
+   0.2642,
+   0.2905,
+   0.2642,
+   0.2546
+  ],
+  "match": [
+   0.2642,
+   0.2905,
+   0.2642,
+   0.2546
+  ],
+  "bad": [
+   0.1881,
+   0.1953,
+   0.1967,
+   0.1944
+  ]
+ },
+ "1547": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of pale white steamed fish cakes with dill and a lemon wedge on a plate, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 1,
+  "score": [
+   0.2279,
+   0.287,
+   0.2609,
+   0.2296
+  ],
+  "match": [
+   0.2279,
+   0.287,
+   0.2609,
+   0.2296
+  ],
+  "bad": [
+   0.1741,
+   0.1731,
+   0.1802,
+   0.169
+  ]
+ },
+ "1683": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of shredded chicken and cabbage salad with carrot, mint and peanuts in a white bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.2818,
+   0.2943,
+   0.2928,
+   0.303
+  ],
+  "match": [
+   0.2818,
+   0.2943,
+   0.2928,
+   0.303
+  ],
+  "bad": [
+   0.1868,
+   0.1754,
+   0.1853,
+   0.1898
+  ]
+ }
+}

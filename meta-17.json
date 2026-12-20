@@ -1,0 +1,227 @@
+{
+ "916": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Chicken broth with egg and herbs, served in a deep bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white ceramic bowl",
+  "best": 0,
+  "score": [
+   0.3113,
+   0.3004,
+   0.2948,
+   0.3015
+  ],
+  "match": [
+   0.3113,
+   0.3004,
+   0.2948,
+   0.3015
+  ],
+  "bad": [
+   0.1724,
+   0.1897,
+   0.1843,
+   0.1746
+  ]
+ },
+ "993": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of liver kebab skewers with onions, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.25,
+   0.2711,
+   0.2842,
+   0.2797
+  ],
+  "match": [
+   0.25,
+   0.2711,
+   0.2842,
+   0.2797
+  ],
+  "bad": [
+   0.1882,
+   0.1929,
+   0.1746,
+   0.1885
+  ]
+ },
+ "1118": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of bulgur pilaf with tomato in a bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.271,
+   0.2703,
+   0.2795,
+   0.2903
+  ],
+  "match": [
+   0.271,
+   0.2703,
+   0.2795,
+   0.2903
+  ],
+  "bad": [
+   0.1803,
+   0.1924,
+   0.1715,
+   0.1865
+  ]
+ },
+ "1254": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Chinese garlic broccoli, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.2858,
+   0.2907,
+   0.3048,
+   0.2781
+  ],
+  "match": [
+   0.2858,
+   0.2907,
+   0.3048,
+   0.2781
+  ],
+  "bad": [
+   0.173,
+   0.1825,
+   0.189,
+   0.1844
+  ]
+ },
+ "1364": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of chicken soup with clear glass noodles in a bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.3227,
+   0.2867,
+   0.3148,
+   0.2982
+  ],
+  "match": [
+   0.3227,
+   0.2867,
+   0.3148,
+   0.2982
+  ],
+  "bad": [
+   0.1924,
+   0.1908,
+   0.1829,
+   0.1803
+  ]
+ },
+ "1434": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of glass of white curd drink, served in a glass, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2661,
+   0.274,
+   0.2743,
+   0.2698
+  ],
+  "match": [
+   0.2661,
+   0.274,
+   0.2743,
+   0.2698
+  ],
+  "bad": [
+   0.1564,
+   0.1609,
+   0.1632,
+   0.1587
+  ]
+ },
+ "1484": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of salad of grilled eggplant, peppers and tomatoes, served in a salad bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2741,
+   0.2673,
+   0.2395,
+   0.2545
+  ],
+  "match": [
+   0.2741,
+   0.2673,
+   0.2395,
+   0.2545
+  ],
+  "bad": [
+   0.1828,
+   0.2023,
+   0.1874,
+   0.1839
+  ]
+ },
+ "1559": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of buckwheat with fried mushrooms and boiled egg halves on a plate, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.3093,
+   0.2969,
+   0.2697,
+   0.3125
+  ],
+  "match": [
+   0.3093,
+   0.2969,
+   0.2697,
+   0.3125
+  ],
+  "bad": [
+   0.1818,
+   0.1828,
+   0.1918,
+   0.2055
+  ]
+ },
+ "1732": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of a glass of dark red cranberry kisiel drink, thick fruit jelly beverage with cranberries beside it, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2572,
+   0.2748,
+   0.2878,
+   0.2668
+  ],
+  "match": [
+   0.2572,
+   0.2748,
+   0.2878,
+   0.2668
+  ],
+  "bad": [
+   0.1461,
+   0.1656,
+   0.166,
+   0.1562
+  ]
+ }
+}

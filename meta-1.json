@@ -1,0 +1,252 @@
+{
+ "860": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of gozleme: thin folded flatbread with spinach and cheese, cut in pieces, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.312,
+   0.2399,
+   0.3164,
+   0.3236
+  ],
+  "match": [
+   0.312,
+   0.2399,
+   0.3164,
+   0.3236
+  ],
+  "bad": [
+   0.154,
+   0.1636,
+   0.1406,
+   0.1574
+  ]
+ },
+ "924": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Vegetable and herb omelette, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.2809,
+   0.2607,
+   0.2803,
+   0.2644
+  ],
+  "match": [
+   0.2809,
+   0.2607,
+   0.2803,
+   0.2644
+  ],
+  "bad": [
+   0.1878,
+   0.1966,
+   0.1785,
+   0.1829
+  ]
+ },
+ "999": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Bukhara pilaf: rice with lamb, yellow carrots and raisins on a large plate, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2274,
+   0.2166,
+   0.302,
+   0.2647
+  ],
+  "match": [
+   0.2276,
+   0.2178,
+   0.302,
+   0.2647
+  ],
+  "bad": [
+   0.1781,
+   0.17,
+   0.1866,
+   0.1894
+  ]
+ },
+ "1146": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of cabbage rolls: cabbage leaves rolled around meat and rice filling, in tomato sauce, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.3226,
+   0.3206,
+   0.2381,
+   0.3131
+  ],
+  "match": [
+   0.3226,
+   0.3206,
+   0.2381,
+   0.3131
+  ],
+  "bad": [
+   0.2256,
+   0.2309,
+   0.1826,
+   0.2181
+  ]
+ },
+ "1276": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Steamed hake with lemon and dill, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2656,
+   0.3122,
+   0.2679,
+   0.27
+  ],
+  "match": [
+   0.2656,
+   0.3122,
+   0.2679,
+   0.27
+  ],
+  "bad": [
+   0.1733,
+   0.1795,
+   0.1854,
+   0.1842
+  ]
+ },
+ "1389": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Grilled fish with mango salsa, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 3,
+  "score": [
+   0.2793,
+   0.3018,
+   0.2976,
+   0.3031
+  ],
+  "match": [
+   0.2793,
+   0.3018,
+   0.2976,
+   0.3031
+  ],
+  "bad": [
+   0.1756,
+   0.1863,
+   0.175,
+   0.1765
+  ]
+ },
+ "1442": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Mongolian baked meat pies: oval golden baked yeast dough pies with minced meat filling, one cut open, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.277,
+   0.2564,
+   0.2624,
+   0.2714
+  ],
+  "match": [
+   0.277,
+   0.2564,
+   0.2624,
+   0.2714
+  ],
+  "bad": [
+   0.1687,
+   0.1686,
+   0.1817,
+   0.1749
+  ]
+ },
+ "1491": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of gaymak with honey: thick clotted cream in a small bowl with honey poured over, bread beside, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2907,
+   0.2853,
+   0.25,
+   0.2566
+  ],
+  "match": [
+   0.2907,
+   0.2853,
+   0.25,
+   0.2566
+  ],
+  "bad": [
+   0.179,
+   0.1951,
+   0.165,
+   0.194
+  ]
+ },
+ "1563": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of white fish fillets baked with carrot, zucchini and lemon on opened foil, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2726,
+   0.2573,
+   0.2606,
+   0.2475
+  ],
+  "match": [
+   0.2726,
+   0.2573,
+   0.2606,
+   0.2475
+  ],
+  "bad": [
+   0.1772,
+   0.1766,
+   0.1807,
+   0.193
+  ]
+ },
+ "551": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Tomato salad with brynza, served in a salad bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.2518,
+   0.2421,
+   0.25,
+   0.2593
+  ],
+  "match": [
+   0.2518,
+   0.2459,
+   0.25,
+   0.2593
+  ],
+  "bad": [
+   0.1941,
+   0.2034,
+   0.1957,
+   0.1982
+  ]
+ }
+}

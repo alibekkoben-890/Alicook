@@ -1,0 +1,227 @@
+{
+ "907": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of steamed pumpkin cubes: soft bright orange cubes of steamed pumpkin on a plate, sprinkled with ground cinnamon, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.3015,
+   0.2643,
+   0.294,
+   0.279
+  ],
+  "match": [
+   0.3015,
+   0.2643,
+   0.294,
+   0.279
+  ],
+  "bad": [
+   0.1732,
+   0.1728,
+   0.1899,
+   0.1722
+  ]
+ },
+ "986": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of glass of white ayran yogurt drink, served in a baking dish, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2615,
+   0.262,
+   0.2714,
+   0.2572
+  ],
+  "match": [
+   0.2615,
+   0.262,
+   0.2714,
+   0.2572
+  ],
+  "bad": [
+   0.1613,
+   0.154,
+   0.1634,
+   0.151
+  ]
+ },
+ "1024": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of mushrooms baked with melted suluguni cheese in a clay dish, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 1,
+  "score": [
+   0.2827,
+   0.3143,
+   0.3143,
+   0.284
+  ],
+  "match": [
+   0.2827,
+   0.3143,
+   0.3143,
+   0.284
+  ],
+  "bad": [
+   0.1542,
+   0.1857,
+   0.1793,
+   0.1667
+  ]
+ },
+ "1169": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of diamond-shaped layered walnut baklava, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.255,
+   0.2294,
+   0.2803,
+   0.25
+  ],
+  "match": [
+   0.255,
+   0.2294,
+   0.2803,
+   0.25
+  ],
+  "bad": [
+   0.1749,
+   0.1593,
+   0.1518,
+   0.1585
+  ]
+ },
+ "1298": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Cottage cheese with herbs and cucumber, served in a salad bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2962,
+   0.2815,
+   0.2561,
+   0.2564
+  ],
+  "match": [
+   0.2962,
+   0.2815,
+   0.2561,
+   0.2564
+  ],
+  "bad": [
+   0.1817,
+   0.1753,
+   0.169,
+   0.1661
+  ]
+ },
+ "1426": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of khonin eleg: fried lamb liver pieces with small white cubes of tail fat and onion in a pan, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2774,
+   0.2035,
+   0.2198,
+   0.2453
+  ],
+  "match": [
+   0.2774,
+   0.2194,
+   0.2276,
+   0.2453
+  ],
+  "bad": [
+   0.1955,
+   0.2012,
+   0.193,
+   0.1752
+  ]
+ },
+ "1475": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of eggplant with tomatoes and eggs in a pan, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.27,
+   0.2901,
+   0.293,
+   0.2372
+  ],
+  "match": [
+   0.27,
+   0.2901,
+   0.293,
+   0.2417
+  ],
+  "bad": [
+   0.1694,
+   0.1785,
+   0.2022,
+   0.2008
+  ]
+ },
+ "1553": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of a bowl of white cottage cheese mixed with diced cucumber, dill and green onion, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 1,
+  "score": [
+   0.2953,
+   0.3256,
+   0.2935,
+   0.2652
+  ],
+  "match": [
+   0.2953,
+   0.3256,
+   0.2935,
+   0.2652
+  ],
+  "bad": [
+   0.1818,
+   0.1785,
+   0.1644,
+   0.1657
+  ]
+ },
+ "1698": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of sliced pork roulade rolls with bacon and pickle filling, braised in brown gravy, on a plate with potatoes, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.3055,
+   0.284,
+   0.2801,
+   0.3128
+  ],
+  "match": [
+   0.3055,
+   0.284,
+   0.2801,
+   0.3128
+  ],
+  "bad": [
+   0.1787,
+   0.1855,
+   0.1986,
+   0.2027
+  ]
+ }
+}

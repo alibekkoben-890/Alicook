@@ -1,0 +1,227 @@
+{
+ "900": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Steamed fluffy omelette slice with herbs on a plate, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 1,
+  "score": [
+   0.2864,
+   0.309,
+   0.2705,
+   0.2893
+  ],
+  "match": [
+   0.2864,
+   0.309,
+   0.2705,
+   0.2893
+  ],
+  "bad": [
+   0.1802,
+   0.1757,
+   0.1855,
+   0.1793
+  ]
+ },
+ "982": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of kuyrmash: a bowl of roasted crunchy golden millet grains mixed with butter and sugar, small white kurt pieces beside, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.2365,
+   0.2301,
+   0.206,
+   0.2658
+  ],
+  "match": [
+   0.2365,
+   0.2301,
+   0.2136,
+   0.2658
+  ],
+  "bad": [
+   0.1853,
+   0.1734,
+   0.179,
+   0.1751
+  ]
+ },
+ "1021": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Penovani (puff pastry khachapuri), served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.2823,
+   0.237,
+   0.3042,
+   0.2581
+  ],
+  "match": [
+   0.2823,
+   0.237,
+   0.3042,
+   0.2581
+  ],
+  "bad": [
+   0.1774,
+   0.1427,
+   0.1908,
+   0.1577
+  ]
+ },
+ "1159": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Armenian tapaka: flattened fried whole chicken with crispy skin in a pan, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2541,
+   0.2313,
+   0.2305,
+   0.2282
+  ],
+  "match": [
+   0.2541,
+   0.2313,
+   0.2305,
+   0.2282
+  ],
+  "bad": [
+   0.1786,
+   0.1749,
+   0.1767,
+   0.1711
+  ]
+ },
+ "1289": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Chicken and buckwheat soup, served in a deep bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white ceramic bowl",
+  "best": 1,
+  "score": [
+   0.2665,
+   0.307,
+   0.2814,
+   0.2765
+  ],
+  "match": [
+   0.2665,
+   0.307,
+   0.2814,
+   0.2765
+  ],
+  "bad": [
+   0.1618,
+   0.1774,
+   0.1728,
+   0.1638
+  ]
+ },
+ "1419": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of mutton and potato soup in a bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white ceramic bowl",
+  "best": 2,
+  "score": [
+   0.255,
+   0.2759,
+   0.2789,
+   0.2549
+  ],
+  "match": [
+   0.255,
+   0.2759,
+   0.2789,
+   0.2549
+  ],
+  "bad": [
+   0.184,
+   0.1817,
+   0.1838,
+   0.1711
+  ]
+ },
+ "1469": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of chicken and vegetables on a round convex saj pan, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2273,
+   0.2675,
+   0.2844,
+   0.2787
+  ],
+  "match": [
+   0.2273,
+   0.2675,
+   0.2844,
+   0.2787
+  ],
+  "bad": [
+   0.1666,
+   0.182,
+   0.1951,
+   0.183
+  ]
+ },
+ "1546": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of a plate of cooked pearl barley mixed with fried mushrooms and onion, parsley, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.3109,
+   0.2669,
+   0.279,
+   0.2881
+  ],
+  "match": [
+   0.3109,
+   0.2669,
+   0.279,
+   0.2881
+  ],
+  "bad": [
+   0.1703,
+   0.1735,
+   0.1753,
+   0.1693
+  ]
+ },
+ "1647": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Peruvian chicken noodle soup in a deep bowl, pale creamy broth, thin egg noodles, diced potatoes, shredded chicken, a poached egg on top, green onion, rustic table, natural light, high detail, served on a plain white ceramic bowl",
+  "best": 0,
+  "score": [
+   0.3118,
+   0.2595,
+   0.2827,
+   0.2976
+  ],
+  "match": [
+   0.3118,
+   0.2595,
+   0.2827,
+   0.2976
+  ],
+  "bad": [
+   0.1753,
+   0.1785,
+   0.1815,
+   0.1808
+  ]
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "904": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Boiled chicken breast with buckwheat, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.3071,
+   0.2866,
+   0.3167,
+   0.2823
+  ],
+  "match": [
+   0.3071,
+   0.2866,
+   0.3167,
+   0.2823
+  ],
+  "bad": [
+   0.1871,
+   0.1746,
+   0.1821,
+   0.1849
+  ]
+ },
+ "985": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Kazakh balish: large round baked pie with meat and potatoes, cut, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 0,
+  "score": [
+   0.3228,
+   0.2995,
+   0.2339,
+   0.2589
+  ],
+  "match": [
+   0.3228,
+   0.2995,
+   0.2341,
+   0.2589
+  ],
+  "bad": [
+   0.2057,
+   0.1792,
+   0.1843,
+   0.1931
+  ]
+ },
+ "1023": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of spicy beef stew in tomato sauce in a bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2519,
+   0.2523,
+   0.2529,
+   0.245
+  ],
+  "match": [
+   0.2519,
+   0.2523,
+   0.2529,
+   0.245
+  ],
+  "bad": [
+   0.1924,
+   0.1847,
+   0.1877,
+   0.1808
+  ]
+ },
+ "1166": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of white crumbly cheese mixed with green herbs, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 2,
+  "score": [
+   0.2306,
+   0.2867,
+   0.291,
+   0.2831
+  ],
+  "match": [
+   0.2338,
+   0.2867,
+   0.291,
+   0.2831
+  ],
+  "bad": [
+   0.1903,
+   0.1835,
+   0.1735,
+   0.21
+  ]
+ },
+ "1296": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of Poached chicken and cucumber salad, served in a salad bowl, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 0,
+  "score": [
+   0.2895,
+   0.2752,
+   0.2888,
+   0.2759
+  ],
+  "match": [
+   0.2895,
+   0.2752,
+   0.2888,
+   0.2759
+  ],
+  "bad": [
+   0.1932,
+   0.1807,
+   0.187,
+   0.1815
+  ]
+ },
+ "1425": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of fried meat with onion on a plate, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.1877,
+   0.2424,
+   0.2582,
+   0.2513
+  ],
+  "match": [
+   0.2038,
+   0.2424,
+   0.2582,
+   0.2513
+  ],
+  "bad": [
+   0.1861,
+   0.1796,
+   0.1992,
+   0.2
+  ]
+ },
+ "1473": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of eggplant, pepper and tomato stew, served on a plain white round ceramic plate, on a wooden table, natural light, appetizing, high detail",
+  "best": 1,
+  "score": [
+   0.2487,
+   0.2808,
+   0.265,
+   0.2457
+  ],
+  "match": [
+   0.2487,
+   0.2808,
+   0.265,
+   0.2457
+  ],
+  "bad": [
+   0.1751,
+   0.1926,
+   0.2,
+   0.1871
+  ]
+ },
+ "1548": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of a bowl of salad with sliced cucumber, pink radish, chopped boiled egg and yogurt dressing, dill, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 3,
+  "score": [
+   0.2477,
+   0.205,
+   0.2082,
+   0.2595
+  ],
+  "match": [
+   0.2477,
+   0.2156,
+   0.2159,
+   0.2595
+  ],
+  "bad": [
+   0.1865,
+   0.1867,
+   0.1813,
+   0.1858
+  ]
+ },
+ "1696": {
+  "model": "stabilityai/stable-diffusion-xl-base-1.0 + ByteDance/SDXL-Lightning (4-step UNet)",
+  "steps": 4,
+  "size": 768,
+  "prompt": "Food photo of braised red cabbage with apple in a white bowl, glossy purple cabbage, side dish, on a wooden table, natural light, appetizing, high detail, served on a plain white round ceramic plate",
+  "best": 2,
+  "score": [
+   0.2835,
+   0.3006,
+   0.3138,
+   0.2926
+  ],
+  "match": [
+   0.2835,
+   0.3006,
+   0.3138,
+   0.2926
+  ],
+  "bad": [
+   0.175,
+   0.1869,
+   0.1899,
+   0.1954
+  ]
+ }
+}
